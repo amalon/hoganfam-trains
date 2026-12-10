@@ -1,0 +1,3 @@
+#define TRAIN_TUBE_SKIN		TRAIN_TUBE
+#define TRAIN_NAME		tube
+#include "tube.yml.in"

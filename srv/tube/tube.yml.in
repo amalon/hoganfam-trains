@@ -1,0 +1,54 @@
+TRAIN_NAME:
+  name: tube
+  savedName: TRAIN_NAME
+  wait:
+    distance: 10.0
+    delay: 5.0
+    acceleration: 0.00325
+    deceleration: 0.00285
+    predict: true
+  speedLimit: 1.1176
+  collision:
+    players: CANCEL
+    misc: CANCEL
+    train: CANCEL
+    block: CANCEL
+  slowDown: false
+  keepChunksLoaded: true
+  carts:
+    0:
+#include "bogie.yml.in"
+      flipped: false
+    1:
+#define DOOR_ANIM_1 doors_l
+#define DOOR_ANIM_2 doors_r
+#include "carriage-end.yml.in"
+      flipped: false
+    2:
+#include "bogie-jacob.yml.in"
+    3:
+#define DOOR_ANIM_1 doors_l
+#define DOOR_ANIM_2 doors_r
+#include "carriage-middle.yml.in"
+    4:
+#include "bogie-jacob.yml.in"
+    5:
+#define DOOR_ANIM_1 doors_l
+#define DOOR_ANIM_2 doors_r
+#include "carriage-middle.yml.in"
+    6:
+#include "bogie-jacob.yml.in"
+    7:
+#define DOOR_ANIM_1 doors_l
+#define DOOR_ANIM_2 doors_r
+#include "carriage-middle.yml.in"
+    8:
+#include "bogie-jacob.yml.in"
+    9:
+#define DOOR_ANIM_1 doors_r
+#define DOOR_ANIM_2 doors_l
+#include "carriage-end.yml.in"
+      flipped: true
+    10:
+#include "bogie.yml.in"
+      flipped: true

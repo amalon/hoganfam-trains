@@ -1,0 +1,56 @@
+      exitOffset:
+        ==: Vector
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      exitYawLocked: false
+      exitYaw: 0.0
+      exitPitchLocked: false
+      exitPitch: 0.0
+      model:
+        type: EMPTY
+        attachments:
+          0:
+            type: WE_SCHEMATIC
+            position:
+              transform: HEAD
+              posX: 0.0
+              posY: 0.0
+              posZ: 0.0
+              rotX: 0.0
+              rotY: 0.0
+              rotZ: 0.0
+            schematic: hoganfam_tc_tube_bogie_jacob
+#if ENABLE_PLATFORMS
+          2:
+            type: EMPTY
+            position:
+              transform: head
+              posX: 0.0
+              posY: 1.28
+              posZ: 0.0
+              rotX: 0.0
+              rotY: 0.0
+              rotZ: 0.0
+            attachments:
+              0:
+#define POS_Z 0.0
+#include "platform_strip.yml.in"
+#endif // ENABLE_PLATFORMS
+        physical:
+          cartLength: 1.0
+          wheelCenter: 0.0
+          wheelDistance: 2.0000000000000004
+          cartCouplerLength: 0.0
+        position:
+          transform: HEAD
+          posX: 0.0
+          posY: 0.0
+          posZ: 0.0
+          rotX: 0.0
+          rotY: 0.0
+          rotZ: 0.0
+        editor:
+          selectedIndex: 0
+      entityType: MINECART
+      flipped: false

@@ -42,6 +42,7 @@ Screenshot                                                          | Train ID  
 [![metro](docs/metro_thumb.jpg)](./docs/metro.md)                   | `metro`         | [Metro (Inspired by DLR B07)](./docs/metro.md)<br/>Standard blue and white livery
 [![metro\_red](docs/metro_red_thumb.jpg)](./docs/metro.md)          | `metro_red`     | [Metro (Inspired by DLR B07)](./docs/metro.md)<br/>Red line variant
 [![metro\_yellow](docs/metro_yellow_thumb.jpg)](./docs/metro.md)    | `metro_yellow`  | [Metro (Inspired by DLR B07)](./docs/metro.md)<br/>Yellow line variant
+[![tube](docs/tube_thumb.jpg)](./docs/tube.md)                      | `tube`          | [London Tube Train](./docs/tube.md)
 
 
 License 
@@ -149,6 +150,11 @@ Modules can be reloaded with the TrainCarts command:
 ```
 /train globalconfig reload --savedtrainproperties
 ```
+
+### WorldEdit Schematics
+
+For schematic based trains you will also need to copy the schematics found in
+`srv/schematics/` into your `plugins/WorldEdit/schematics/` folder.
 
 
 Spawning a train

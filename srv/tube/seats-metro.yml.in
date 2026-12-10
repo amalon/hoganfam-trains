@@ -1,0 +1,40 @@
+                type: EMPTY
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: POS_Z
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                  anchor: default
+                attachments:
+                  0:
+                    type: SEAT
+                    position:
+                      transform: HYBRID_ARMORSTAND_HEAD
+                      posX: 0.81
+                      posY: 0.0
+                      posZ: 0.0
+                      rotX: 0.0
+                      rotY: 90.0
+                      rotZ: 0.0
+                    firstPersonViewMode: DYNAMIC
+                    displayMode: DEFAULT
+                    firstPersonViewLockMode: 'OFF'
+                    lockRotation: true
+                  1:
+                    type: SEAT
+                    position:
+                      transform: HYBRID_ARMORSTAND_HEAD
+                      posX: -0.81
+                      posY: 0.0
+                      posZ: 0.0
+                      rotX: 0.0
+                      rotY: -90.0
+                      rotZ: 0.0
+                    firstPersonViewMode: DYNAMIC
+                    displayMode: DEFAULT
+                    firstPersonViewLockMode: 'OFF'
+                    lockRotation: true
+#undef POS_Z

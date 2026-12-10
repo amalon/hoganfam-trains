@@ -1,0 +1,58 @@
+            type: EMPTY
+            position:
+              transform: HYBRID_ARMORSTAND_HEAD
+              posX: 0.0
+              posY: 0.0
+              posZ: POS_Z
+              rotX: 0.0
+              rotY: ROT_Y
+              rotZ: 0.0
+              anchor: default
+            attachments:
+              0:
+                type: WE_SCHEMATIC
+                position:
+                  transform: HEAD
+                  posX: 1.0
+                  posY: 1.0
+                  posZ: 0.5
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                  anchor: default
+                schematic: hoganfam_tc_tube_doors_left
+                animations:
+                  DOOR_ANIM:
+                    nodes:
+                      - t=2.0 scene=o
+                      - t=0.2
+                      - t=0.8 x=0.2 y=0.0625 z=0.03
+                      - t=11.0 x=0.2 y=0.0625 z=1.0
+                      - t=0.8 x=0.2 y=0.0625 z=1.0 scene=c
+                      - t=0.2 x=0.2 y=0.0625 z=0.03
+                      - t=0.0
+              1:
+                type: WE_SCHEMATIC
+                position:
+                  transform: HEAD
+                  posX: 1.0
+                  posY: 1.0
+                  posZ: -0.5
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                  anchor: default
+                schematic: hoganfam_tc_tube_doors_right
+                animations:
+                  DOOR_ANIM:
+                    nodes:
+                      - t=2.0 scene=o
+                      - t=0.2
+                      - t=0.8 x=0.2 y=0.0625 z=-0.03
+                      - t=11.0 x=0.2 y=0.0625 z=-1.0
+                      - t=0.8 x=0.2 y=0.0625 z=-1.0 scene=c
+                      - t=0.2 x=0.2 y=0.0625 z=-0.03
+                      - t=0.0
+#undef POS_Z
+#undef ROT_Y
+#undef DOOR_ANIM

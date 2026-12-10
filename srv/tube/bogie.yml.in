@@ -1,0 +1,38 @@
+      exitOffset:
+        ==: Vector
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      exitYawLocked: false
+      exitYaw: 0.0
+      exitPitchLocked: false
+      exitPitch: 0.0
+      model:
+        type: EMPTY
+        attachments:
+          0:
+            type: WE_SCHEMATIC
+            position:
+              transform: HEAD
+              posX: 0.0
+              posY: 0.0
+              posZ: -1.5
+              rotX: 0.0
+              rotY: 0.0
+              rotZ: 0.0
+            schematic: hoganfam_tc_tube_bogie
+        physical:
+          cartLength: 2.5
+          wheelCenter: -1.25
+          wheelDistance: 2.2
+        position:
+          transform: HEAD
+          posX: 0.0
+          posY: 0.0
+          posZ: 0.0
+          rotX: 0.0
+          rotY: 0.0
+          rotZ: 0.0
+        editor:
+          selectedIndex: 0
+      entityType: MINECART

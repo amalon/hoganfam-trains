@@ -1,0 +1,41 @@
+                type: EMPTY
+                position:
+                  transform: head
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: POS_Z
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                attachments:
+                  0:
+                    type: PLATFORM
+                    position:
+                      transform: head
+                      posX: -1.0
+                      posY: -1.58
+                      posZ: 0.0
+                      rotX: 0.0
+                      rotY: 0.0
+                      rotZ: 0.0
+                  1:
+                    type: PLATFORM
+                    position:
+                      transform: head
+                      posX: 0.0
+                      posY: -1.58
+                      posZ: 0.0
+                      rotX: 0.0
+                      rotY: 0.0
+                      rotZ: 0.0
+                  2:
+                    type: PLATFORM
+                    position:
+                      transform: head
+                      posX: 1.0
+                      posY: -1.58
+                      posZ: 0.0
+                      rotX: 0.0
+                      rotY: 0.0
+                      rotZ: 0.0
+#undef POS_Z

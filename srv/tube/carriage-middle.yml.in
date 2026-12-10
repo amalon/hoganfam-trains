@@ -1,0 +1,119 @@
+      exitOffset:
+        ==: Vector
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      exitYawLocked: false
+      exitYaw: 0.0
+      exitPitchLocked: false
+      exitPitch: 0.0
+      model:
+        type: EMPTY
+        attachments:
+          0:
+            type: WE_SCHEMATIC
+            position:
+              transform: HEAD
+              posX: 0.0
+              posY: 0.0
+              posZ: 0.0
+              rotX: 0.0
+              rotY: 0.0
+              rotZ: 0.0
+              anchor: default
+            schematic: hoganfam_tc_tube_carriage_middle
+          1:
+#define POS_Z 0.0
+#define ROT_Y 0.0
+#define DOOR_ANIM DOOR_ANIM_1
+#include "doors.yml.in"
+          2:
+#define POS_Z 0.0
+#define ROT_Y 180.0
+#define DOOR_ANIM DOOR_ANIM_2
+#include "doors.yml.in"
+#if ENABLE_SEATING
+          4:
+            type: EMPTY
+            position:
+              transform: HYBRID_ARMORSTAND_HEAD
+              posX: 0.0
+              posY: 1.54
+              posZ: 0.0
+              rotX: 0.0
+              rotY: 0.0
+              rotZ: 0.0
+              anchor: default
+            attachments:
+              0:
+#define POS_Z -1.5
+#include "seats-metro.yml.in"
+              1:
+#define POS_Z -2.5
+#include "seats-metro.yml.in"
+              3:
+#define POS_Z -3.5
+#include "seats-metro.yml.in"
+              4:
+#define POS_Z 1.5
+#include "seats-metro.yml.in"
+              5:
+#define POS_Z 2.5
+#include "seats-metro.yml.in"
+              6:
+#define POS_Z 3.5
+#include "seats-metro.yml.in"
+#endif // ENABLE_SEATING
+#if ENABLE_PLATFORMS
+          5:
+            type: EMPTY
+            position:
+              transform: head
+              posX: 0.0
+              posY: 1.28
+              posZ: 0.0
+              rotX: 0.0
+              rotY: 0.0
+              rotZ: 0.0
+            attachments:
+              0:
+#define POS_Z 4.5
+#include "platform_strip.yml.in"
+              1:
+#define POS_Z 3.5
+#include "platform_strip.yml.in"
+              2:
+#define POS_Z 2.5
+#include "platform_strip.yml.in"
+              3:
+#define POS_Z 1.5
+#include "platform_strip.yml.in"
+              4:
+#define POS_Z 0.5
+#include "platform_strip.yml.in"
+              5:
+#define POS_Z -0.5
+#include "platform_strip.yml.in"
+              6:
+#define POS_Z -1.5
+#include "platform_strip.yml.in"
+              7:
+#define POS_Z -2.5
+#include "platform_strip.yml.in"
+              8:
+#define POS_Z -3.5
+#include "platform_strip.yml.in"
+              9:
+#define POS_Z -4.5
+#include "platform_strip.yml.in"
+#endif // ENABLE_PLATFORMS
+        physical:
+          cartLength: 10.0
+          wheelCenter: 0.0
+          wheelDistance: 10.0
+          cartCouplerLength: 0.0
+        position: {}
+      entityType: MINECART
+      flipped: false
+#undef DOOR_ANIM_1
+#undef DOOR_ANIM_2
