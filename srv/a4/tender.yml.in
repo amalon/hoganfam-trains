@@ -36,7 +36,6 @@
               rotY: 0.0
               rotZ: 0.0
             text: ' '
-            schematic: ''
 #if ENABLE_PLATFORMS
             attachments:
               0:
@@ -93,7 +92,6 @@
               rotY: 0.0
               rotZ: 0.0
             text: ' '
-            schematic: ''
           2:
             type: ITEM
             position:
@@ -119,7 +117,6 @@
               rotY: 0.0
               rotZ: 0.0
             text: ' '
-            schematic: ''
             item:
               ==: org.bukkit.inventory.ItemStack
               v: 3465
