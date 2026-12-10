@@ -32,6 +32,8 @@
 #define ROT_Y 180.0
 #define DOOR_ANIM DOOR_ANIM_2
 #include "doors.yml.in"
+          3:
+#include "sounds.yml.in"
 #if ENABLE_SEATING
           4:
             type: EMPTY

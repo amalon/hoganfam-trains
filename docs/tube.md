@@ -68,3 +68,20 @@ animate reset
 doors_l
 1.0 2.0
 ```
+
+[Effect signs](https://wiki.traincarts.net/p/TrainCarts/Signs/Effect)
+placed in the same place as the door animation signs can be used to trigger
+door opening and closing sound effects, for example:
+```
+[+train:right]
+effect
+doors
+```
+
+You may need to stop the previous door effect as the train enters the platform,
+for example in the same place as the station sign:
+```
+[+train]
+effect stop
+doors
+```

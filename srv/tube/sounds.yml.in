@@ -1,0 +1,316 @@
+            type: EMPTY
+            position:
+              transform: HYBRID_ARMORSTAND_HEAD
+              posX: 0.0
+              posY: 0.0
+              posZ: 0.0
+              rotX: 0.0
+              rotY: 0.0
+              rotZ: 0.0
+              anchor: default
+            attachments:
+              0:
+                type: SOUND
+                names:
+                  - idle
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: 0.0
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                runMode: ASYNCHRONOUS
+                sound:
+                  key: hoganfam:tc.tube.idle
+                  category: master
+                  atPlayer: false
+                soundAlt:
+                  atPlayer: false
+                perspectiveMode: SAME
+                autoResume: false
+              1:
+                type: SEQUENCER
+                names:
+                  - Idling
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: 0.0
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                start:
+                  interrupt: false
+                  effects: []
+                runMode: ASYNCHRONOUS
+                loop:
+                  duration: 3.0
+                  effects:
+                    - type: Simple
+                      effect: idle
+                      config: {}
+                  interrupt: true
+                stop:
+                  effects: []
+                  interrupt: false
+                autoplay:
+                  type: CONDITIONAL
+                  left:
+                    type: INPUT-SPEED
+                    mode: TRAIN
+                    output: SPEED
+                  right:
+                    type: CONSTANT
+                    output: 0.0
+                  operator: EQUAL
+                  falseOutput:
+                    type: BOOLEAN
+                    output: 0.0
+                  trueOutput:
+                    type: BOOLEAN
+                    output: 1.0
+              2:
+                type: SOUND
+                names:
+                  - accel
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: 0.0
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                runMode: ASYNCHRONOUS
+                sound:
+                  key: hoganfam:tc.tube.accel.st
+                  category: master
+                  atPlayer: false
+                soundAlt:
+                  atPlayer: false
+                  key: hoganfam:tc.tube.accel.mo
+                perspectiveMode: CART
+                autoResume: false
+                volume:
+                  base: 1.0
+                  random: 0.0
+              3:
+                type: SOUND
+                names:
+                  - cruise
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: 0.0
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                runMode: ASYNCHRONOUS
+                sound:
+                  key: hoganfam:tc.tube.cruise.st
+                  category: master
+                  atPlayer: false
+                soundAlt:
+                  atPlayer: false
+                  key: hoganfam:tc.tube.cruise.mo
+                perspectiveMode: CART
+                autoResume: false
+                volume:
+                  base: 0.5
+                  random: 0.0
+              4:
+                type: SOUND
+                names:
+                  - decel
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: 0.0
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                runMode: ASYNCHRONOUS
+                sound:
+                  key: hoganfam:tc.tube.decel.st
+                  category: master
+                  atPlayer: false
+                soundAlt:
+                  atPlayer: false
+                  key: hoganfam:tc.tube.decel.mo
+                perspectiveMode: CART
+                autoResume: false
+                volume:
+                  base: 1.0
+                  random: 0.0
+              5:
+                type: SEQUENCER
+                names:
+                  - Moving
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: 0.0
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                runMode: ASYNCHRONOUS
+                autoplay:
+                  type: LIST
+                  functions:
+                    - type: CONDITIONAL
+                      left:
+                        type: INPUT-SPEED
+                        mode: TRAIN
+                        output: ACCELERATION
+                      right:
+                        type: CONSTANT
+                        output: 0.0
+                      operator: GREATER_THAN
+                      falseOutput:
+                        type: BOOLEAN
+                        output: 0.0
+                      trueOutput:
+                        type: BOOLEAN
+                        output: 1.0
+                    - type: CONDITIONAL
+                      left:
+                        type: INPUT-SPEED
+                        mode: TRAIN
+                        output: SPEED
+                      right:
+                        type: CONSTANT
+                        output: 0.275
+                      operator: GREATER_THAN
+                      falseOutput:
+                        type: BOOLEAN
+                        output: 0.0
+                      trueOutput:
+                        type: BOOLEAN
+                        output: 1.0
+                      functionMode: OR
+                start:
+                  interrupt: true
+                  effects:
+                    - type: Simple
+                      effect: accel
+                      config: {}
+                  duration: 3.0
+                loop:
+                  duration: 1.0
+                  effects:
+                    - type: Simple
+                      effect: cruise
+                      config: {}
+                      volume:
+                        type: LIST
+                        functions:
+                          - type: INPUT-SPEED
+                            mode: TRAIN
+                            output: SPEED
+                          - type: CONSTANT
+                            output: 1.5
+                            functionMode: MULTIPLY
+                      pitch:
+                        type: LIST
+                        functions:
+                          - type: INPUT-SPEED
+                            mode: TRAIN
+                            output: SPEED
+                          - type: CONSTANT
+                            output: 1.0
+                            functionMode: MULTIPLY
+                      active:
+                        type: BOOLEAN
+                        output: 1.0
+                  interrupt: true
+                stop:
+                  effects:
+                    - type: Simple
+                      effect: decel
+                      config: {}
+                  interrupt: true
+                  duration: 5.0
+              6:
+                type: SOUND
+                names:
+                  - door_open
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: 0.0
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                runMode: ASYNCHRONOUS
+                sound:
+                  key: hoganfam:tc.tube.door_opening.mo
+                  category: master
+                  atPlayer: false
+                soundAlt:
+                  atPlayer: false
+                perspectiveMode: SAME
+                autoResume: false
+              7:
+                type: SOUND
+                names:
+                  - door_close
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: 0.0
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                runMode: ASYNCHRONOUS
+                sound:
+                  key: hoganfam:tc.tube.door_closing.mo
+                  category: master
+                  atPlayer: false
+                soundAlt:
+                  atPlayer: false
+                perspectiveMode: SAME
+                autoResume: false
+                text: ' '
+              8:
+                type: SEQUENCER
+                names:
+                  - doors
+                position:
+                  transform: HYBRID_ARMORSTAND_HEAD
+                  posX: 0.0
+                  posY: 0.0
+                  posZ: 0.0
+                  rotX: 0.0
+                  rotY: 0.0
+                  rotZ: 0.0
+                runMode: ASYNCHRONOUS
+                start:
+                  interrupt: false
+                  effects:
+                    - type: Simple
+                      effect: door_open
+                      config:
+                        delay: 3.5
+                      active:
+                        type: BOOLEAN
+                        output: 1.0
+                    - type: Simple
+                      effect: door_close
+                      config:
+                        delay: 15.0
+                      stopAfter: 5.12
+                  duration: 16.0
+                loop:
+                  effects: []
+                  interrupt: true
+                stop:
+                  effects: []
+                  interrupt: true

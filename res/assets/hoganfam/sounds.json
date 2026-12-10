@@ -1,0 +1,60 @@
+{
+    "tc.tube.door_opening.mo": {
+        "subtitle": "Tube train doors open",
+        "sounds": [
+            "hoganfam:tc/tube/door_opening_mo"
+        ]
+    },
+    "tc.tube.door_closing.mo": {
+        "subtitle": "Tube train doors close",
+        "sounds": [
+            "hoganfam:tc/tube/door_closing_mo"
+        ]
+    },
+    "tc.tube.idle": {
+        "subtitle": "Tube train idles",
+        "sounds": [
+            "hoganfam:tc/tube/96stock_idle_mo"
+        ]
+    },
+    "tc.tube.accel.mo": {
+        "subtitle": "Tube train accelerates",
+        "sounds": [
+            "hoganfam:tc/tube/96stock_accel_mo"
+        ]
+    },
+    "tc.tube.accel.st": {
+        "subtitle": "Tube train accelerates",
+        "sounds": [
+            "hoganfam:tc/tube/96stock_accel_st"
+        ]
+    },
+    "tc.tube.cruise.mo": {
+        "subtitle": "Tube train cruises",
+        "sounds": [
+            "hoganfam:tc/tube/96stock_cruise1_mo",
+            "hoganfam:tc/tube/96stock_cruise2_mo",
+            "hoganfam:tc/tube/96stock_cruise3_mo"
+        ]
+    },
+    "tc.tube.cruise.st": {
+        "subtitle": "Tube train cruises",
+        "sounds": [
+            "hoganfam:tc/tube/96stock_cruise1_st",
+            "hoganfam:tc/tube/96stock_cruise2_st",
+            "hoganfam:tc/tube/96stock_cruise3_st"
+        ]
+    },
+    "tc.tube.decel.mo": {
+        "subtitle": "Tube train decelerates",
+        "sounds": [
+            "hoganfam:tc/tube/96stock_decel_mo"
+        ]
+    },
+    "tc.tube.decel.st": {
+        "subtitle": "Tube train decelerates",
+        "sounds": [
+            "hoganfam:tc/tube/96stock_decel_st"
+        ]
+    }
+}

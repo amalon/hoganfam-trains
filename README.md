@@ -64,10 +64,19 @@ which players can walk while a train is stationary):
 Various other files in `res/` are from Minecraft:
  - `res/assets/minecraft/textures/item/gold_pickaxe.png`
 
-All original files in `res/**/amalon/` are released under the [Creative Commons
-Attribution-Share Alike 3.0 Unported] unless otherwise stated.
- - Copyright © 2022-2023 James Hogan <james@albanarts.com>
- - Copyright © 2022-2023 Samuel Hogan
+All files in `res/**/amalon/` and `res/**/hoganfam/` are released under the
+[Creative Commons Attribution-Share Alike 3.0 Unported] unless otherwise
+stated.
+ - Copyright © 2022-2026 James Hogan <james@albanarts.com>
+ - Copyright © 2022-2026 Samuel Hogan
+
+The following sound files are derived from the work of others:
+ - `res/assets/hoganfam/sounds/tc/tube/96stock_*.ogg` are derived from
+   ["96 stock.wav" by doubletrigger](https://freesound.org/s/111612/),
+   originally [Creative Commons Attribution 3.0 Unported].
+ - `res/assets/hoganfam/sounds/tc/tube/door_*.ogg` are derived from
+   ["London Underground: closing doors re-open due to blockage" by peridactyloptrix](https://freesound.org/s/213890/),
+   originally [Creative Commons Zero 1.0].
 
 
 Download
@@ -226,3 +235,5 @@ support the project, please consider donating with
 [SmoothCoasters client side mod]: https://modrinth.com/mod/smoothcoasters
 [GNU General Public License, version 2]: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 [Creative Commons Attribution-Share Alike 3.0 Unported]: https://creativecommons.org/licenses/by-sa/3.0/
+[Creative Commons Attribution 3.0 Unported]: https://creativecommons.org/licenses/by/3.0/
+[Creative Commons Zero 1.0]: https://creativecommons.org/publicdomain/zero/1.0/
